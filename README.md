@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.png" width="88" height="88" alt="MuSic"></p>
 <h1 align="center">MuSic</h1>
 
 <p align="center">在 Windows 和 Mac 上听本地音乐、整理歌单、看同步歌词。</p>
@@ -7,6 +8,12 @@
   <a href="https://github.com/Apricity-gino/MuSic/releases/download/v0.1.0/MuSic-0.1.0-mac-arm64.dmg"><strong>下载 Mac 版</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Apricity-gino/MuSic/releases/latest">版本说明</a>
+</p>
+
+<p align="center">
+  <img width="49%" src="assets/library.png" alt="MuSic 音乐库">
+  <img width="49%" src="assets/lyrics.png" alt="MuSic 展开播放器与同步歌词">
+  <br><sub>音乐库与同步歌词界面 · 图中曲目为演示内容，安装包不含音乐。</sub>
 </p>
 
 ## 安装 v0.1.0
